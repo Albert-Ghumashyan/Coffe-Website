@@ -806,6 +806,16 @@ section{
     }
 }
 
+@media (max-width:615px){
+    .box-container .box h3 {
+        font-size: 17px;
+    }
+
+    .box-container .box .price {
+        font-size: 16px;
+    }
+}
+
 @media (max-width: 597px){
     .menu .box-container .box h3 {
         font-size: 18px;
@@ -813,6 +823,10 @@ section{
 
     .menu .box-container .box .price {
         font-size: 17px;
+    }
+
+    .btn {
+        font-size: 1.1rem;
     }
 }
 
@@ -941,6 +955,10 @@ section{
         font-size: 16px;
     }
 
+    .header .logo img {
+        height: 4rem;
+    }
+
     .blogs .box-container .box .content span {
         font-size: 12px;
     }
@@ -959,6 +977,10 @@ section{
 
     .header .card-items-container {
       right: -115%;
+    }
+
+    .header .icons i {
+        font-size: 2rem;
     }
 }
 
